@@ -1,5 +1,22 @@
+# Build output
 bin/
 obj/
-/packages/
+packages/
+
+# IDE and user-specific files
+.idea/
+.vs/
+*.user
+*.suo
+*.DotSettings.user
+*.sln.DotSettings.user
 riderModule.iml
-/_ReSharper.Caches/
+_ReSharper.Caches/
+
+# OS files
+.DS_Store
+
+# Runtime artifacts
+Reports/
+reports/
+system_events.log
